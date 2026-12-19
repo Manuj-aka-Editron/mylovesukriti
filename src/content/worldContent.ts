@@ -289,7 +289,7 @@ export const worldContent = {
         subtitle: "The first flower you received",
         annotation: "Fig. II — Lilium",
         message:
-          "The first flower that found its way from my hands to yours—and somehow became your favourite. Watching something we shared become part of what you love means everything to me.",
+          "The very first flower you ever received, and the one that quietly grew into your favourite. Anything that holds a special place in your heart holds one in mine too.",
       },
       {
         id: "peony",
@@ -359,7 +359,7 @@ export const worldContent = {
 
   flowerSurprises: [
     { flower: "Tulip", note: "A quiet tulip for the girl who brightens my days without trying." },
-    { flower: "Lily", note: "A white lily—a reminder of the very first flower that became ours." },
+    { flower: "Lily", note: "A white lily—the very first flower you received, and the one that became your favourite." },
     { flower: "Peony", note: "A soft peony for your gentle heart and warm smile." },
   ],
 
