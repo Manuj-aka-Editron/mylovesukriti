@@ -1,0 +1,723 @@
+[
+  {
+    "language": "English",
+    "phrase": "I love you",
+    "transliteration": "I love you",
+    "script": "Latin",
+    "verified": true
+  },
+  {
+    "language": "French",
+    "phrase": "Je t'aime",
+    "transliteration": "Je t'aime",
+    "script": "Latin",
+    "verified": true
+  },
+  {
+    "language": "Spanish",
+    "phrase": "Te quiero",
+    "transliteration": "Te quiero",
+    "script": "Latin",
+    "verified": true
+  },
+  {
+    "language": "Italian",
+    "phrase": "Ti amo",
+    "transliteration": "Ti amo",
+    "script": "Latin",
+    "verified": true
+  },
+  {
+    "language": "Portuguese",
+    "phrase": "Eu te amo",
+    "transliteration": "Eu te amo",
+    "script": "Latin",
+    "verified": true
+  },
+  {
+    "language": "German",
+    "phrase": "Ich liebe dich",
+    "transliteration": "Ich liebe dich",
+    "script": "Latin",
+    "verified": true
+  },
+  {
+    "language": "Dutch",
+    "phrase": "Ik hou van jou",
+    "transliteration": "Ik hou van jou",
+    "script": "Latin",
+    "verified": true
+  },
+  {
+    "language": "Swedish",
+    "phrase": "Jag älskar dig",
+    "transliteration": "Jag alskar dig",
+    "script": "Latin",
+    "verified": true
+  },
+  {
+    "language": "Norwegian",
+    "phrase": "Jeg elsker deg",
+    "transliteration": "Jeg elsker deg",
+    "script": "Latin",
+    "verified": true
+  },
+  {
+    "language": "Danish",
+    "phrase": "Jeg elsker dig",
+    "transliteration": "Jeg elsker dig",
+    "script": "Latin",
+    "verified": true
+  },
+  {
+    "language": "Icelandic",
+    "phrase": "Ég elska þig",
+    "transliteration": "Eg elska thig",
+    "script": "Latin",
+    "verified": true
+  },
+  {
+    "language": "Romanian",
+    "phrase": "Te iubesc",
+    "transliteration": "Te iubesc",
+    "script": "Latin",
+    "verified": true
+  },
+  {
+    "language": "Catalan",
+    "phrase": "T'estimo",
+    "transliteration": "T'estimo",
+    "script": "Latin",
+    "verified": true
+  },
+  {
+    "language": "Galician",
+    "phrase": "Quérote",
+    "transliteration": "Querote",
+    "script": "Latin",
+    "verified": true
+  },
+  {
+    "language": "Basque",
+    "phrase": "Maite zaitut",
+    "transliteration": "Maite zaitut",
+    "script": "Latin",
+    "verified": true
+  },
+  {
+    "language": "Irish",
+    "phrase": "Grá agam duit",
+    "transliteration": "Gra agam duit",
+    "script": "Latin",
+    "verified": true
+  },
+  {
+    "language": "Welsh",
+    "phrase": "Rwy'n dy garu di",
+    "transliteration": "Rwy'n dy garu di",
+    "script": "Latin",
+    "verified": true
+  },
+  {
+    "language": "Scottish Gaelic",
+    "phrase": "Tha gaol agam ort",
+    "transliteration": "Tha gaol agam ort",
+    "script": "Latin",
+    "verified": true
+  },
+  {
+    "language": "Afrikaans",
+    "phrase": "Ek het jou lief",
+    "transliteration": "Ek het jou lief",
+    "script": "Latin",
+    "verified": true
+  },
+  {
+    "language": "Luxembourgish",
+    "phrase": "Ech hunn dech gär",
+    "transliteration": "Ech hunn dech gar",
+    "script": "Latin",
+    "verified": true
+  },
+  {
+    "language": "Maltese",
+    "phrase": "Inħobbok",
+    "transliteration": "Inhobbok",
+    "script": "Latin",
+    "verified": true
+  },
+  {
+    "language": "Corsican",
+    "phrase": "Ti tengu caru",
+    "transliteration": "Ti tengu caru",
+    "script": "Latin",
+    "verified": true
+  },
+  {
+    "language": "Polish",
+    "phrase": "Kocham cię",
+    "transliteration": "Kocham cie",
+    "script": "Latin",
+    "verified": true
+  },
+  {
+    "language": "Czech",
+    "phrase": "Miluji tě",
+    "transliteration": "Miluji te",
+    "script": "Latin",
+    "verified": true
+  },
+  {
+    "language": "Slovak",
+    "phrase": "Ľúbim ťa",
+    "transliteration": "Lubim ta",
+    "script": "Latin",
+    "verified": true
+  },
+  {
+    "language": "Croatian",
+    "phrase": "Volim te",
+    "transliteration": "Volim te",
+    "script": "Latin",
+    "verified": true
+  },
+  {
+    "language": "Slovenian",
+    "phrase": "Ljubim te",
+    "transliteration": "Ljubim te",
+    "script": "Latin",
+    "verified": true
+  },
+  {
+    "language": "Hungarian",
+    "phrase": "Szeretlek",
+    "transliteration": "Szeretlek",
+    "script": "Latin",
+    "verified": true
+  },
+  {
+    "language": "Finnish",
+    "phrase": "Rakastan sinua",
+    "transliteration": "Rakastan sinua",
+    "script": "Latin",
+    "verified": true
+  },
+  {
+    "language": "Estonian",
+    "phrase": "Ma armastan sind",
+    "transliteration": "Ma armastan sind",
+    "script": "Latin",
+    "verified": true
+  },
+  {
+    "language": "Latvian",
+    "phrase": "Es tevi mīlu",
+    "transliteration": "Es tevi milu",
+    "script": "Latin",
+    "verified": true
+  },
+  {
+    "language": "Lithuanian",
+    "phrase": "Aš tave myliu",
+    "transliteration": "As tave myliu",
+    "script": "Latin",
+    "verified": true
+  },
+  {
+    "language": "Albanian",
+    "phrase": "Të dua",
+    "transliteration": "Te dua",
+    "script": "Latin",
+    "verified": true
+  },
+  {
+    "language": "Turkish",
+    "phrase": "Seni seviyorum",
+    "transliteration": "Seni seviyorum",
+    "script": "Latin",
+    "verified": true
+  },
+  {
+    "language": "Azerbaijani",
+    "phrase": "Mən səni sevirəm",
+    "transliteration": "Men seni sevirem",
+    "script": "Latin",
+    "verified": true
+  },
+  {
+    "language": "Uzbek",
+    "phrase": "Men seni sevaman",
+    "transliteration": "Men seni sevaman",
+    "script": "Latin",
+    "verified": true
+  },
+  {
+    "language": "Turkmen",
+    "phrase": "Men seni söýýärin",
+    "transliteration": "Men seni soyyarin",
+    "script": "Latin",
+    "verified": true
+  },
+  {
+    "language": "Russian",
+    "phrase": "Я тебя люблю",
+    "transliteration": "Ya tebya lyublyu",
+    "script": "Cyrillic",
+    "verified": true
+  },
+  {
+    "language": "Ukrainian",
+    "phrase": "Я тебе кохаю",
+    "transliteration": "Ya tebe kokhayu",
+    "script": "Cyrillic",
+    "verified": true
+  },
+  {
+    "language": "Belarusian",
+    "phrase": "Я цябе кахаю",
+    "transliteration": "Ya tsyabe kakhayu",
+    "script": "Cyrillic",
+    "verified": true
+  },
+  {
+    "language": "Bulgarian",
+    "phrase": "Обичам те",
+    "transliteration": "Obicham te",
+    "script": "Cyrillic",
+    "verified": true
+  },
+  {
+    "language": "Serbian",
+    "phrase": "Волим те",
+    "transliteration": "Volim te",
+    "script": "Cyrillic",
+    "verified": true
+  },
+  {
+    "language": "Macedonian",
+    "phrase": "Те сакам",
+    "transliteration": "Te sakam",
+    "script": "Cyrillic",
+    "verified": true
+  },
+  {
+    "language": "Kazakh",
+    "phrase": "Мен сені жақсы көремін",
+    "transliteration": "Men seni zhaksy koremin",
+    "script": "Cyrillic",
+    "verified": true
+  },
+  {
+    "language": "Kyrgyz",
+    "phrase": "Мен сени сүйөм",
+    "transliteration": "Men seni suyom",
+    "script": "Cyrillic",
+    "verified": true
+  },
+  {
+    "language": "Mongolian",
+    "phrase": "Би чамд хайртай",
+    "transliteration": "Bi chamd khairtai",
+    "script": "Cyrillic",
+    "verified": true
+  },
+  {
+    "language": "Greek",
+    "phrase": "Σ' αγαπώ",
+    "transliteration": "S' agapo",
+    "script": "Greek",
+    "verified": true
+  },
+  {
+    "language": "Georgian",
+    "phrase": "მიყვარხარ",
+    "transliteration": "Miqvarkhar",
+    "script": "Georgian",
+    "verified": true
+  },
+  {
+    "language": "Armenian",
+    "phrase": "Ես քեզ սիրում եմ",
+    "transliteration": "Yes kez sirum yem",
+    "script": "Armenian",
+    "verified": true
+  },
+  {
+    "language": "Hindi",
+    "phrase": "मैं तुमसे प्यार करता हूँ",
+    "transliteration": "Main tumse pyaar karta hoon",
+    "script": "Devanagari",
+    "verified": true
+  },
+  {
+    "language": "Marathi",
+    "phrase": "माझं तुझ्यावर प्रेम आहे",
+    "transliteration": "Majha tujhyavar prem aahe",
+    "script": "Devanagari",
+    "verified": true
+  },
+  {
+    "language": "Nepali",
+    "phrase": "म तिमीलाई माया गर्छु",
+    "transliteration": "Ma timilai maya garchu",
+    "script": "Devanagari",
+    "verified": true
+  },
+  {
+    "language": "Sanskrit",
+    "phrase": "अहं त्वां स्निह्यामि",
+    "transliteration": "Aham tvam snihyami",
+    "script": "Devanagari",
+    "verified": true
+  },
+  {
+    "language": "Bengali",
+    "phrase": "আমি তোমায় ভালোবাসি",
+    "transliteration": "Ami tomay bhalobashi",
+    "script": "Bengali",
+    "verified": true
+  },
+  {
+    "language": "Assamese",
+    "phrase": "মই তোমাক ভাল পাওঁ",
+    "transliteration": "Moi tomak bhal pao",
+    "script": "Bengali",
+    "verified": true
+  },
+  {
+    "language": "Punjabi",
+    "phrase": "ਮੈਂ ਤੈਨੂੰ ਪਿਆਰ ਕਰਦਾ ਹਾਂ",
+    "transliteration": "Main tainu pyaar karda haan",
+    "script": "Gurmukhi",
+    "verified": true
+  },
+  {
+    "language": "Gujarati",
+    "phrase": "હું તને પ્રેમ કરું છું",
+    "transliteration": "Hu tane prem karu chu",
+    "script": "Gujarati",
+    "verified": true
+  },
+  {
+    "language": "Tamil",
+    "phrase": "நான் உன்னை காதலிக்கிறேன்",
+    "transliteration": "Naan unnai kaadhalikkiren",
+    "script": "Tamil",
+    "verified": true
+  },
+  {
+    "language": "Telugu",
+    "phrase": "నేను నిన్ను ప్రేమిస్తున్నాను",
+    "transliteration": "Nenu ninnu premistunnanu",
+    "script": "Telugu",
+    "verified": true
+  },
+  {
+    "language": "Kannada",
+    "phrase": "ನಾನು ನಿನ್ನನ್ನು ಪ್ರೀತಿಸುತ್ತೇನೆ",
+    "transliteration": "Naanu ninnannu preetisuttene",
+    "script": "Kannada",
+    "verified": true
+  },
+  {
+    "language": "Malayalam",
+    "phrase": "ഞാൻ നിന്നെ സ്നേഹിക്കുന്നു",
+    "transliteration": "Njan ninne snehikkunnu",
+    "script": "Malayalam",
+    "verified": true
+  },
+  {
+    "language": "Odia",
+    "phrase": "ମୁଁ ତୁମକୁ ଭଲ ପାଏ",
+    "transliteration": "Mu tumaku bhala pae",
+    "script": "Odia",
+    "verified": true
+  },
+  {
+    "language": "Sinhala",
+    "phrase": "මම ඔයාට ආදරෙයි",
+    "transliteration": "Mama oyata adarei",
+    "script": "Sinhala",
+    "verified": true
+  },
+  {
+    "language": "Urdu",
+    "phrase": "میں تم سے محبت کرتا ہوں",
+    "transliteration": "Main tumse mohabbat karta hoon",
+    "script": "Arabic",
+    "verified": true
+  },
+  {
+    "language": "Arabic",
+    "phrase": "أحبك",
+    "transliteration": "Uhibbuki",
+    "script": "Arabic",
+    "verified": true
+  },
+  {
+    "language": "Persian",
+    "phrase": "دوستت دارم",
+    "transliteration": "Dooset daram",
+    "script": "Arabic",
+    "verified": true
+  },
+  {
+    "language": "Pashto",
+    "phrase": "زه تا سره مینه لرم",
+    "transliteration": "Za ta sara meena laram",
+    "script": "Arabic",
+    "verified": true
+  },
+  {
+    "language": "Kurdish",
+    "phrase": "Ez ji te hez dikim",
+    "transliteration": "Ez ji te hez dikim",
+    "script": "Latin",
+    "verified": true
+  },
+  {
+    "language": "Hebrew",
+    "phrase": "אני אוהב אותך",
+    "transliteration": "Ani ohev otach",
+    "script": "Hebrew",
+    "verified": true
+  },
+  {
+    "language": "Amharic",
+    "phrase": "እወድሻለሁ",
+    "transliteration": "Ewedishalehu",
+    "script": "Ethiopic",
+    "verified": true
+  },
+  {
+    "language": "Tigrinya",
+    "phrase": "የፍቅረኪ እየ",
+    "transliteration": "Yefqreki eye",
+    "script": "Ethiopic",
+    "verified": true
+  },
+  {
+    "language": "Japanese",
+    "phrase": "愛してる",
+    "transliteration": "Aishiteru",
+    "script": "Japanese",
+    "verified": true
+  },
+  {
+    "language": "Korean",
+    "phrase": "사랑해",
+    "transliteration": "Saranghae",
+    "script": "Korean",
+    "verified": true
+  },
+  {
+    "language": "Mandarin Chinese",
+    "phrase": "我爱你",
+    "transliteration": "Wo ai ni",
+    "script": "Chinese",
+    "verified": true
+  },
+  {
+    "language": "Cantonese",
+    "phrase": "我愛你",
+    "transliteration": "Ngo oi nei",
+    "script": "Chinese",
+    "verified": true
+  },
+  {
+    "language": "Vietnamese",
+    "phrase": "Anh yêu em",
+    "transliteration": "Anh yeu em",
+    "script": "Latin",
+    "verified": true
+  },
+  {
+    "language": "Thai",
+    "phrase": "ฉันรักคุณ",
+    "transliteration": "Chan rak khun",
+    "script": "Thai",
+    "verified": true
+  },
+  {
+    "language": "Lao",
+    "phrase": "ຂ້ອຍຮັກເຈົ້າ",
+    "transliteration": "Khoi hak chao",
+    "script": "Lao",
+    "verified": true
+  },
+  {
+    "language": "Khmer",
+    "phrase": "ខ្ញុំស្រឡាញ់អ្នក",
+    "transliteration": "Knyom sralanh neak",
+    "script": "Khmer",
+    "verified": true
+  },
+  {
+    "language": "Burmese",
+    "phrase": "မင်းကိုချစ်တယ်",
+    "transliteration": "Min ko chit tal",
+    "script": "Myanmar",
+    "verified": true
+  },
+  {
+    "language": "Indonesian",
+    "phrase": "Aku cinta kamu",
+    "transliteration": "Aku cinta kamu",
+    "script": "Latin",
+    "verified": true
+  },
+  {
+    "language": "Malay",
+    "phrase": "Saya cinta padamu",
+    "transliteration": "Saya cinta padamu",
+    "script": "Latin",
+    "verified": true
+  },
+  {
+    "language": "Filipino",
+    "phrase": "Mahal kita",
+    "transliteration": "Mahal kita",
+    "script": "Latin",
+    "verified": true
+  },
+  {
+    "language": "Cebuano",
+    "phrase": "Gihigugma tika",
+    "transliteration": "Gihigugma tika",
+    "script": "Latin",
+    "verified": true
+  },
+  {
+    "language": "Javanese",
+    "phrase": "Aku tresna marang sliramu",
+    "transliteration": "Aku tresna marang sliramu",
+    "script": "Latin",
+    "verified": true
+  },
+  {
+    "language": "Tibetan",
+    "phrase": "ང་ཁྱེད་རང་ལ་དགའ་པོ་ཡོད།",
+    "transliteration": "Nga khyed rang la dga po yod",
+    "script": "Tibetan",
+    "verified": true
+  },
+  {
+    "language": "Swahili",
+    "phrase": "Nakupenda",
+    "transliteration": "Nakupenda",
+    "script": "Latin",
+    "verified": true
+  },
+  {
+    "language": "Yoruba",
+    "phrase": "Mo nifẹ rẹ",
+    "transliteration": "Mo nife re",
+    "script": "Latin",
+    "verified": true
+  },
+  {
+    "language": "Igbo",
+    "phrase": "A hụrụ m gị n'anya",
+    "transliteration": "A huru m gi n'anya",
+    "script": "Latin",
+    "verified": true
+  },
+  {
+    "language": "Zulu",
+    "phrase": "Ngiyakuthanda",
+    "transliteration": "Ngiyakuthanda",
+    "script": "Latin",
+    "verified": true
+  },
+  {
+    "language": "Xhosa",
+    "phrase": "Ndiyakuthanda",
+    "transliteration": "Ndiyakuthanda",
+    "script": "Latin",
+    "verified": true
+  },
+  {
+    "language": "Shona",
+    "phrase": "Ndinokuda",
+    "transliteration": "Ndinokuda",
+    "script": "Latin",
+    "verified": true
+  },
+  {
+    "language": "Hausa",
+    "phrase": "Ina son ki",
+    "transliteration": "Ina son ki",
+    "script": "Latin",
+    "verified": true
+  },
+  {
+    "language": "Somali",
+    "phrase": "Waan ku jeclahay",
+    "transliteration": "Waan ku jeclahay",
+    "script": "Latin",
+    "verified": true
+  },
+  {
+    "language": "Malagasy",
+    "phrase": "Tiako ianao",
+    "transliteration": "Tiako ianao",
+    "script": "Latin",
+    "verified": true
+  },
+  {
+    "language": "Hawaiian",
+    "phrase": "Aloha wau iā ʻoe",
+    "transliteration": "Aloha wau ia oe",
+    "script": "Latin",
+    "verified": true
+  },
+  {
+    "language": "Maori",
+    "phrase": "Aroha ahau ki a koe",
+    "transliteration": "Aroha ahau ki a koe",
+    "script": "Latin",
+    "verified": true
+  },
+  {
+    "language": "Samoan",
+    "phrase": "Ou te alofa ia te oe",
+    "transliteration": "Ou te alofa ia te oe",
+    "script": "Latin",
+    "verified": true
+  },
+  {
+    "language": "Fijian",
+    "phrase": "Au domoni iko",
+    "transliteration": "Au domoni iko",
+    "script": "Latin",
+    "verified": true
+  },
+  {
+    "language": "Quechua",
+    "phrase": "Kuyayki",
+    "transliteration": "Kuyayki",
+    "script": "Latin",
+    "verified": true
+  },
+  {
+    "language": "Guarani",
+    "phrase": "Rohayhu",
+    "transliteration": "Rohayhu",
+    "script": "Latin",
+    "verified": true
+  },
+  {
+    "language": "Nahuatl",
+    "phrase": "Nimitztlazohtla",
+    "transliteration": "Nimitztlazohtla",
+    "script": "Latin",
+    "verified": true
+  },
+  {
+    "language": "Esperanto",
+    "phrase": "Mi amas vin",
+    "transliteration": "Mi amas vin",
+    "script": "Latin",
+    "verified": true
+  }
+]
